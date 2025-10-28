@@ -1,0 +1,662 @@
+type: collection.insomnia.rest/5.0
+name: Collection
+meta:
+  id: wrk_9232f98bac144ac2bfaf3f3f84d92332
+  created: 1761618342472
+  modified: 1761618354416
+  description: ""
+collection:
+  - name: performance colaboradores API
+    meta:
+      id: fld_11cd04c758df4d81ba4ee345811deb08
+      created: 1761617786431
+      modified: 1761618470246
+      sortKey: -1761169249861.5
+      description: ""
+    children:
+      - name: Notas finais
+        meta:
+          id: fld_293075e6561449b3883a397b8497538b
+          created: 1761617786444
+          modified: 1761617786444
+          sortKey: -1761436004848
+          description: ""
+        children:
+          - url: "{{ _.api_url }}/notas_finais"
+            name: Obter todas as notas finais
+            meta:
+              id: req_aa66538df14c4eb6b4dd455caab51801
+              created: 1761617786445
+              modified: 1761618492739
+              isPrivate: false
+              description: ""
+              sortKey: -1761436013192
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/notas_finais/colaborador?matricula=161000"
+            name: Obter todas as notas finais de um colaborador por matrícula
+            meta:
+              id: req_0c202f80dc8d45a0aba53e8d32ebf1e3
+              created: 1761617786446
+              modified: 1761618483713
+              isPrivate: false
+              description: ""
+              sortKey: -1761436013392
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url
+              }}/notas_finais/colaborador?matricula=12345&data_inicio=2025-10-2\
+              5&data_fim=2025-10-31"
+            name: Obter todas as notas finais de um colaborador por matrícula e dentro de um
+              range de data
+            meta:
+              id: req_a772d55f7f264df7ba0879f8b6857027
+              created: 1761617786447
+              modified: 1761618489935
+              isPrivate: false
+              description: ""
+              sortKey: -1761436013292
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Colaboradores
+        meta:
+          id: fld_b0c6e0b6862f42ef83f5d95eb754a2e6
+          created: 1761618566549
+          modified: 1761618573319
+          sortKey: -1761291984240.5
+          description: ""
+        children:
+          - url: "{{ _.api_url }}/colaboradores"
+            name: Obter todos os colaboradores
+            meta:
+              id: req_9476fb267b4a47bbbcf3316acd406904
+              created: 1761617786439
+              modified: 1761618585474
+              isPrivate: false
+              description: ""
+              sortKey: -1761618585442
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/notas_finais/colaborador?matricula=12345"
+            name: Obter as notas finais de um colaborador pela matricula
+            meta:
+              id: req_07e5ec3a17e14880bdb0d1df9a08bd9c
+              created: 1761617786440
+              modified: 1761618592973
+              isPrivate: false
+              description: ""
+              sortKey: -1761618585492
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/colaboradores"
+            name: Cadastrar colaborador
+            meta:
+              id: req_7bc8d084b26c48359c69cca04dcc97fc
+              created: 1761617786441
+              modified: 1761618597564
+              isPrivate: false
+              description: ""
+              sortKey: -1761618585454.5
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "matricula": "12345",
+                  "nome": "Vinicius Silva",
+                  "data_admissao": "2025-10-30",
+                  "cargo": "Engenheiro de Software"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/colaboradores?matricula=12345"
+            name: Editar colaborador
+            meta:
+              id: req_a925416ef3ae49aab1032f584fb8b59c
+              created: 1761617786442
+              modified: 1761618589840
+              isPrivate: false
+              description: ""
+              sortKey: -1761618585542
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "matricula": "12345",
+                  "nome": "Vinicius da Silva dos Santos",
+                  "data_admissao": "2025-10-30",
+                  "cargo": "Engenheiro de Software"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/colaboradores?matricula=12345"
+            name: Deletar colaboradores
+            meta:
+              id: req_a0c574714da141029691060963100d2d
+              created: 1761617786443
+              modified: 1761618595325
+              isPrivate: false
+              description: ""
+              sortKey: -1761618585467
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Avaliações
+        meta:
+          id: fld_275aa77d317145c484c28492f955ffa7
+          created: 1761618654424
+          modified: 1761618722519
+          sortKey: -1761436090676
+          description: ""
+        children:
+          - url: "{{ _.api_url }}/avaliacoes"
+            name: Cadastrar avaliação
+            meta:
+              id: req_63e8491f5f364ceea09d5fc58fbe58eb
+              created: 1761617786434
+              modified: 1761618687584
+              isPrivate: false
+              description: ""
+              sortKey: -1761618678541
+            method: POST
+            body:
+              mimeType: application/json
+              text: >-
+                {
+                  "matricula": "161000",
+                  "data_avaliacao": "2025-11-07",
+                  "comportamental": [
+                    {"numero_questao": 1, "descricao": "Você promove um ambiente colaborativo?", "nota": 1},
+                    {"numero_questao": 2, "descricao": "Você se atualiza e aprende o tempo todo?", "nota": 1},
+                    {"numero_questao": 3, "descricao": "Você utiliza dados para tomar suas decisões?", "nota": 3},
+                    {"numero_questao": 4, "descricao": "Você trabalha com autonomia?", "nota": 5}
+                  ],
+                  "desafios": [
+                    {"numero_desafio": 1, "descricao": "Desafio Backend Legacy", "nota": 5},
+                    {"numero_desafio": 2, "descricao": "Desafio Integração com API externa", "nota": 5},
+                    {"numero_desafio": 3, "descricao": "Desafio Refatoração de Código", "nota": 5},
+                    {"numero_desafio": 4, "descricao": "Desafio Documentação", "nota": 1}
+                  ]
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/avaliacoes/nota_final/9"
+            name: Deletar avaliação com ID
+            meta:
+              id: req_daf382d052e445dd819003673e2b8fe5
+              created: 1761617786435
+              modified: 1761618678362
+              isPrivate: false
+              description: ""
+              sortKey: -1761618678341
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: "{{ _.api_url }}/avaliacoes/10"
+            name: Atualizar avaliação com ID
+            meta:
+              id: req_31ed629345514f03895b811d7a380803
+              created: 1761617786436
+              modified: 1761618685652
+              isPrivate: false
+              description: ""
+              sortKey: -1761618678441
+            method: PUT
+            body:
+              mimeType: application/json
+              text: >-
+                {
+                  "matricula": "12345",
+                  "data_avaliacao": "2025-10-30",
+                  "comportamental": [
+                    {"numero_questao": 1, "descricao": "Você promove um ambiente colaborativo?", "nota": 1},
+                    {"numero_questao": 2, "descricao": "Você se atualiza e aprende o tempo todo?", "nota": 2},
+                    {"numero_questao": 3, "descricao": "Você utiliza dados para tomar suas decisões?", "nota": 3},
+                    {"numero_questao": 4, "descricao": "Você trabalha com autonomia?", "nota": 4}
+                  ],
+                  "desafios": [
+                    {"numero_desafio": 1, "descricao": "Desafio A", "nota": 4},
+                    {"numero_desafio": 2, "descricao": "Desafio B", "nota": 3},
+                    {"numero_desafio": 3, "descricao": "Desafio C", "nota": 2},
+                		{"numero_desafio": 4, "descricao": "Desafio f", "nota": 1}
+                  ]
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - name: Avaliações comportamentais
+            meta:
+              id: fld_0abdb673d16c442d95cda49be805914f
+              created: 1761617786448
+              modified: 1761618727187
+              sortKey: -1761618678591
+              description: ""
+            children:
+              - url: "{{ _.api_url }}/avaliacoes/10"
+                name: Atualizar SOMENTE os itens comportamentais
+                meta:
+                  id: req_22286c1ae3dd4dc990c3761540622050
+                  created: 1761617786437
+                  modified: 1761618631505
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436061263
+                method: PUT
+                body:
+                  mimeType: application/json
+                  text: >-
+                    {
+                      "matricula": "12345",
+                      "data_avaliacao": "2025-10-30",
+                      "comportamental": [
+                        {"numero_questao": 1, "descricao": "Você promove um ambiente colaborativo?", "nota": 5},
+                        {"numero_questao": 2, "descricao": "Você se atualiza e aprende o tempo todo?", "nota": 5},
+                        {"numero_questao": 3, "descricao": "Você utiliza dados para tomar suas decisões?", "nota": 5},
+                        {"numero_questao": 4, "descricao": "Você trabalha com autonomia?", "nota": 5}
+                      ]
+                    }
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: "{{ _.api_url }}/avaliacoes/comportamental?matricula=12345"
+                name: Obter cada avaliação de COMPORTAMENTAL por matrícula
+                meta:
+                  id: req_be4b4de6a88f4e4686796fa030a5cb89
+                  created: 1761617786449
+                  modified: 1761618453588
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436061338
+                method: GET
+                body:
+                  mimeType: application/json
+                  text: ""
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://127.0.0.1:8000/avaliacoes/comportamental?matricula=161000&data_inicio=2025-10-25&data_fim=2025-10-31
+                name: Obter cada avaliação de COMPORTAMENTAL por matrícula + range de data
+                meta:
+                  id: req_5e4668384aac43049931485c69a106d9
+                  created: 1761617786450
+                  modified: 1761617786450
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436061238
+                method: GET
+                body:
+                  mimeType: application/json
+                  text: ""
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://127.0.0.1:8000/avaliacoes/mediaFinalComportamental?matricula=12345
+                name: Obter cada avaliação final de COMPORTAMENTAL por matrícula
+                meta:
+                  id: req_b2789322e429452abf658a71c81fca1d
+                  created: 1761617786451
+                  modified: 1761617786451
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436061288
+                method: GET
+                body:
+                  mimeType: application/json
+                  text: ""
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+          - name: Avaliações de desafio
+            meta:
+              id: fld_38c32996bb9046578aec0d83fe752031
+              created: 1761617786452
+              modified: 1761618725449
+              sortKey: -1761618678641
+              description: ""
+            children:
+              - url: "{{ _.api_url }}/avaliacoes/10"
+                name: Atualizar SOMENTE os desafios
+                meta:
+                  id: req_7d95abc5e2ae4c8f9c5f422c3962e0b9
+                  created: 1761617786438
+                  modified: 1761618636461
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436094050
+                method: PUT
+                body:
+                  mimeType: application/json
+                  text: >-
+                    {
+                      "matricula": "12345",
+                      "data_avaliacao": "2025-10-30",
+                      "desafios": [
+                        {"numero_desafio": 1, "descricao": "Desafio A", "nota": 4.0},
+                        {"numero_desafio": 2, "descricao": "Desafio B", "nota": 4.0},
+                        {"numero_desafio": 3, "descricao": "Desafio C", "nota": 4.0},
+                    		{"numero_desafio": 4, "descricao": "Desafio E", "nota": 4.0}
+                      ]
+                    }
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: "{{ _.api_url }}/avaliacoes/desafio?matricula=12345"
+                name: Obter cada avaliação de DESAFIO por matrícula
+                meta:
+                  id: req_37956567c6fa4b23b8e9937621d5d28a
+                  created: 1761617786453
+                  modified: 1761618447812
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436093975
+                method: GET
+                body:
+                  mimeType: application/json
+                  text: ""
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: "{{ _.api_url
+                  }}/avaliacoes/comportamental?matricula=12345&data_inicio=2025\
+                  -10-27&data_fim=2025-10-31"
+                name: Obter cada avaliação de DESAFIO por matrícula + range de data
+                meta:
+                  id: req_28327692f0614b11a7ad72955b392b30
+                  created: 1761617786454
+                  modified: 1761618438789
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436094075
+                method: GET
+                body:
+                  mimeType: application/json
+                  text: ""
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: "{{ _.api_url }}/avaliacoes/mediaFinalDesafio?matricula=12345"
+                name: Obter cada avaliação final de DESAFIO por matrícula
+                meta:
+                  id: req_b64af81b9c6744928c54c34e0473b087
+                  created: 1761617786455
+                  modified: 1761618444268
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1761436094025
+                method: GET
+                body:
+                  mimeType: application/json
+                  text: ""
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.6.1
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+    environment:
+      api_url: http://54.84.221.149:8000
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_a859602ac34140fab7703c733627780a
+    created: 1733692916427
+    modified: 1759288570345
+  cookies:
+    - id: 0b822d56-02a0-4ef3-ad81-3642ca2cc85d
+      key: XSRF-TOKEN
+      value: a67a0078-8bd9-4e9d-b93f-c06fe7b3adb1
+      domain: us-east-1yhi78jvvh.auth.us-east-1.amazoncognito.com
+      path: /
+      secure: true
+      httpOnly: true
+      hostOnly: true
+    - id: 2b42b79c-efe1-4bc3-b6de-d9a68b2ade6c
+      key: XSRF-TOKEN
+      value: 03b6220e-5139-46f0-ada4-bf01049f8fb4
+      domain: us-east-183ju4bbly.auth.us-east-1.amazoncognito.com
+      path: /
+      secure: true
+      httpOnly: true
+      hostOnly: true
+    - id: cfc28648-6aa3-43b7-9ea5-c357acd2c3e9
+      key: XSRF-TOKEN
+      value: b2b884e0-e5ab-409e-841a-5ed2dec7294a
+      domain: us-east-12wzrtjjhg.auth.us-east-1.amazoncognito.com
+      path: /
+      secure: true
+      httpOnly: true
+      hostOnly: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_984f64c1b3a84c1eaf7da22d56eee4a6
+    created: 1733692916316
+    modified: 1758595134934
+    isPrivate: false
+  data:
+    COGNITO_TOKEN: "{% AwsCognitoToken 'vinicius', 'Ab@caxi13', 'us-east-1',
+      '5g7up90gs89nb87tj2od4e2qun', 'access', '' %}"
